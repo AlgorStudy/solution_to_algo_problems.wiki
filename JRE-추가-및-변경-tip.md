@@ -1,0 +1,1 @@
+http://help.eclipse.org/juno/index.jsp?topic=/org.eclipse.jdt.doc.user/tasks/task-add_new_jre.htm
